@@ -1,0 +1,381 @@
+Country,Year,Raw,Value,Flag,is_aggregate,unreliable_record
+European Union - 27 countries (from 2020),2016,9.1,9.1,,True,False
+Euro area – 21 countries (from 2026),2016,9.4,9.4,,True,False
+Belgium,2016,9.8,9.8,,False,False
+Bulgaria,2016,1.9,1.9,,False,False
+Czechia,2016,11.8,11.8,,False,False
+Denmark,2016,5.1b,5.1,b,False,False
+Germany,2016,8.2,8.2,,False,False
+Estonia,2016,3.7,3.7,,False,False
+Ireland,2016,8.2,8.2,,False,False
+Greece,2016,19.4,19.4,,False,False
+Spain,2016,9.1,9.1,,False,False
+France,2016,12.3,12.3,,False,False
+Croatia,2016,5.8,5.8,,False,False
+Italy,2016,10.3,10.3,,False,False
+Cyprus,2016,12.5,12.5,,False,False
+Latvia,2016,3.3,3.3,,False,False
+Lithuania,2016,0.8,0.8,,False,False
+Luxembourg,2016,5.4,5.4,,False,False
+Hungary,2016,3.7,3.7,,False,False
+Malta,2016,7.1,7.1,,False,False
+Netherlands,2016,4.8,4.8,,False,False
+Austria,2016,11.4,11.4,,False,False
+Poland,2016,12.7,12.7,,False,False
+Portugal,2016,10.8,10.8,,False,False
+Romania,2016,2.6,2.6,,False,False
+Slovenia,2016,7.4,7.4,,False,False
+Slovakia,2016,9.9,9.9,,False,False
+Finland,2016,7.8,7.8,,False,False
+Sweden,2016,4.4,4.4,,False,False
+Iceland,2016,19.2,19.2,,False,False
+Norway,2016,3.2,3.2,,False,False
+Switzerland,2016,4.3,4.3,,False,False
+United Kingdom,2016,14.7,14.7,,False,False
+Bosnia and Herzegovina,2016,9.06,9.06,,False,False
+Montenegro,2016,8.5,8.5,,False,False
+North Macedonia,2016,9.4,9.4,,False,False
+Serbia,2016,10.7,10.7,,False,False
+Türkiye,2016,36.6,36.6,,False,False
+European Union - 27 countries (from 2020),2017,8.8,8.8,,True,False
+Euro area – 21 countries (from 2026),2017,9.1,9.1,,True,False
+Belgium,2017,10.1b,10.1,b,False,False
+Bulgaria,2017,1.4,1.4,,False,False
+Czechia,2017,11.5,11.5,,False,False
+Denmark,2017,5.1b,5.1,b,False,False
+Germany,2017,7.7,7.7,,False,False
+Estonia,2017,3.6,3.6,,False,False
+Ireland,2017,9.3b,9.3,b,False,False
+Greece,2017,18.2,18.2,,False,False
+Spain,2017,8.4,8.4,,False,False
+France,2017,11.9,11.9,,False,False
+Croatia,2017,5.5,5.5,,False,False
+Italy,2017,10.6,10.6,,False,False
+Cyprus,2017,11.7,11.7,,False,False
+Latvia,2017,2.5,2.5,,False,False
+Lithuania,2017,0.9,0.9,,False,False
+Luxembourg,2017,5.3,5.3,,False,False
+Hungary,2017,3.8,3.8,,False,False
+Malta,2017,7.2,7.2,,False,False
+Netherlands,2017,4.6,4.6,,False,False
+Austria,2017,11.3,11.3,,False,False
+Poland,2017,11.8,11.8,,False,False
+Portugal,2017,11.0,11.0,,False,False
+Romania,2017,2.3,2.3,,False,False
+Slovenia,2017,7.3,7.3,,False,False
+Slovakia,2017,9.0,9.0,,False,False
+Finland,2017,7.4,7.4,,False,False
+Sweden,2017,4.2,4.2,,False,False
+Iceland,2017,17.7,17.7,,False,False
+Norway,2017,3.0,3.0,,False,False
+Switzerland,2017,4.1,4.1,,False,False
+United Kingdom,2017,14.2,14.2,,False,False
+Bosnia and Herzegovina,2017,8.77,8.77,,False,False
+Montenegro,2017,9.3,9.3,,False,False
+North Macedonia,2017,10.5,10.5,,False,False
+Serbia,2017,9.0,9.0,,False,False
+Türkiye,2017,35.3,35.3,,False,False
+European Union - 27 countries (from 2020),2018,8.5,8.5,,True,False
+Euro area – 21 countries (from 2026),2018,8.8,8.8,,True,False
+Belgium,2018,9.3,9.3,,False,False
+Bulgaria,2018,1.3,1.3,,False,False
+Czechia,2018,11.4,11.4,,False,False
+Denmark,2018,4.7,4.7,,False,False
+Germany,2018,7.2,7.2,,False,False
+Estonia,2018,3.6,3.6,,False,False
+Ireland,2018,9.8,9.8,,False,False
+Greece,2018,17.2,17.2,,False,False
+Spain,2018,8.0,8.0,,False,False
+France,2018,11.9,11.9,,False,False
+Croatia,2018,6.2,6.2,,False,False
+Italy,2018,10.6b,10.6,b,False,False
+Cyprus,2018,10.7,10.7,,False,False
+Latvia,2018,2.3,2.3,,False,False
+Lithuania,2018,0.7,0.7,,False,False
+Luxembourg,2018,4.1,4.1,,False,False
+Hungary,2018,3.3b,3.3,b,False,False
+Malta,2018,8.3,8.3,,False,False
+Netherlands,2018,4.6,4.6,,False,False
+Austria,2018,11.0,11.0,,False,False
+Poland,2018,11.0,11.0,,False,False
+Portugal,2018,10.4,10.4,,False,False
+Romania,2018,2.0,2.0,,False,False
+Slovenia,2018,7.2,7.2,,False,False
+Slovakia,2018,9.0,9.0,,False,False
+Finland,2018,7.5,7.5,,False,False
+Sweden,2018,4.1b,4.1,b,False,False
+Iceland,2018,17.1,17.1,,False,False
+Norway,2018,2.9,2.9,,False,False
+Switzerland,2018,4.0,4.0,,False,False
+United Kingdom,2018,13.7,13.7,,False,False
+Bosnia and Herzegovina,2018,8.52,8.52,,False,False
+Montenegro,2018,12.6,12.6,,False,False
+North Macedonia,2018,9.6,9.6,,False,False
+Serbia,2018,8.1,8.1,,False,False
+Türkiye,2018,32.4,32.4,,False,False
+European Union - 27 countries (from 2020),2019,8.2,8.2,,True,False
+Euro area – 21 countries (from 2026),2019,8.6,8.6,,True,False
+Belgium,2019,9.5,9.5,,False,False
+Bulgaria,2019,1.1b,1.1,b,False,False
+Czechia,2019,11.0,11.0,,False,False
+Denmark,2019,4.1,4.1,,False,False
+Germany,2019,6.9,6.9,,False,False
+Estonia,2019,3.6,3.6,,False,False
+Ireland,2019,10.0,10.0,,False,False
+Greece,2019,16.6,16.6,,False,False
+Spain,2019,7.2,7.2,,False,False
+France,2019,12.0,12.0,,False,False
+Croatia,2019,6.3,6.3,,False,False
+Italy,2019,10.1,10.1,,False,False
+Cyprus,2019,10.0,10.0,,False,False
+Latvia,2019,2.1,2.1,,False,False
+Lithuania,2019,0.7,0.7,,False,False
+Luxembourg,2019,4.2,4.2,,False,False
+Hungary,2019,3.0,3.0,,False,False
+Malta,2019,9.9,9.9,,False,False
+Netherlands,2019,4.5,4.5,,False,False
+Austria,2019,10.4,10.4,,False,False
+Poland,2019,10.5b,10.5,b,False,False
+Portugal,2019,10.4,10.4,,False,False
+Romania,2019,2.2,2.2,,False,False
+Slovenia,2019,7.1,7.1,,False,False
+Slovakia,2019,9.4,9.4,,False,False
+Finland,2019,7.5,7.5,,False,False
+Sweden,2019,4.1,4.1,,False,False
+Iceland,2019,15.3,15.3,,False,False
+Norway,2019,2.6,2.6,,False,False
+Switzerland,2019,3.8,3.8,,False,False
+United Kingdom,2019,13.8,13.8,,False,False
+Bosnia and Herzegovina,2019,8.26,8.26,,False,False
+Montenegro,2019,14.1b,14.1,b,False,False
+North Macedonia,2019,6.8,6.8,,False,False
+Serbia,2019,7.6,7.6,,False,False
+Türkiye,2019,30.6,30.6,,False,False
+European Union - 27 countries (from 2020),2020,7.4,7.4,,True,False
+Euro area – 21 countries (from 2026),2020,7.8,7.8,,True,False
+Belgium,2020,9.5,9.5,,False,False
+Bulgaria,2020,1.0,1.0,,False,False
+Czechia,2020,9.4,9.4,,False,False
+Denmark,2020,4.2,4.2,,False,False
+Germany,2020,6.0b,6.0,b,False,False
+Estonia,2020,2.9,2.9,,False,False
+Ireland,2020,9.4,9.4,,False,False
+Greece,2020,16.1,16.1,,False,False
+Spain,2020,6.4,6.4,,False,False
+France,2020,11.7,11.7,,False,False
+Croatia,2020,5.8,5.8,,False,False
+Italy,2020,8.9,8.9,,False,False
+Cyprus,2020,9.3,9.3,,False,False
+Latvia,2020,2.2,2.2,,False,False
+Lithuania,2020,0.9,0.9,,False,False
+Luxembourg,2020,3.9,3.9,,False,False
+Hungary,2020,1.9,1.9,,False,False
+Malta,2020,8.8,8.8,,False,False
+Netherlands,2020,3.8,3.8,,False,False
+Austria,2020,9.7,9.7,,False,False
+Poland,2020,9.1,9.1,,False,False
+Portugal,2020,8.7,8.7,,False,False
+Romania,2020,2.1,2.1,,False,False
+Slovenia,2020,6.6,6.6,,False,False
+Slovakia,2020,8.0,8.0,,False,False
+Finland,2020,7.0,7.0,,False,False
+Sweden,2020,3.6,3.6,,False,False
+Iceland,2020,14.0b,14.0,b,False,False
+Norway,2020,2.4,2.4,,False,False
+Switzerland,2020,3.6,3.6,,False,False
+United Kingdom,2020,7.45,7.45,,False,False
+Bosnia and Herzegovina,2020,7.45,7.45,,False,False
+Montenegro,2020,12.2,12.2,,False,False
+North Macedonia,2020,4.2,4.2,,False,False
+Serbia,2020,11.2,11.2,,False,False
+Türkiye,2020,28.4,28.4,,False,False
+European Union - 27 countries (from 2020),2021,7.5b,7.5,b,True,False
+Euro area – 21 countries (from 2026),2021,7.9b,7.9,b,True,False
+Belgium,2021,9.3b,9.3,b,False,False
+Bulgaria,2021,1.2b,1.2,b,False,False
+Czechia,2021,6.3b,6.3,b,False,False
+Denmark,2021,6.0b,6.0,b,False,False
+Germany,2021,6.4b,6.4,b,False,False
+Estonia,2021,2.9b,2.9,b,False,False
+Ireland,2021,8.6b,8.6,b,False,False
+Greece,2021,14.3b,14.3,b,False,False
+Spain,2021,7.0bd,7.0,bd,False,False
+France,2021,10.0bd,10.0,bd,False,False
+Croatia,2021,4.6b,4.6,b,False,False
+Italy,2021,9.7b,9.7,b,False,False
+Cyprus,2021,9.9b,9.9,b,False,False
+Latvia,2021,1.6b,1.6,b,False,False
+Lithuania,2021,0.8b,0.8,b,False,False
+Luxembourg,2021,7.6b,7.6,b,False,False
+Hungary,2021,3.0b,3.0,b,False,False
+Malta,2021,5.7b,5.7,b,False,False
+Netherlands,2021,5.9b,5.9,b,False,False
+Austria,2021,8.4b,8.4,b,False,False
+Poland,2021,7.8b,7.8,b,False,False
+Portugal,2021,9.7b,9.7,b,False,False
+Romania,2021,2.6b,2.6,b,False,False
+Slovenia,2021,6.3b,6.3,b,False,False
+Slovakia,2021,5.6b,5.6,b,False,False
+Finland,2021,6.4b,6.4,b,False,False
+Sweden,2021,7.6b,7.6,b,False,False
+Iceland,2021,14.0b,14.0,b,False,False
+Norway,2021,4.3b,4.3,b,False,False
+Switzerland,2021,7.8b,7.8,b,False,False
+United Kingdom,2021,7.67,7.67,,False,False
+Bosnia and Herzegovina,2021,7.9b,7.9,b,False,False
+Montenegro,2021,14.4b,14.4,b,False,False
+North Macedonia,2021,3.5b,3.5,b,False,False
+Serbia,2021,10.9b,10.9,b,False,False
+Türkiye,2021,30.5b,30.5,b,False,False
+European Union - 27 countries (from 2020),2022,7.3,7.3,,True,False
+Euro area – 21 countries (from 2026),2022,7.7,7.7,,True,False
+Belgium,2022,9.3,9.3,,False,False
+Bulgaria,2022,0.7,0.7,,False,False
+Czechia,2022,8.1,8.1,,False,False
+Denmark,2022,5.6,5.6,,False,False
+Germany,2022,6.0,6.0,,False,False
+Estonia,2022,2.2,2.2,,False,False
+Ireland,2022,9.2,9.2,,False,False
+Greece,2022,12.6,12.6,,False,False
+Spain,2022,7.3d,7.3,d,False,False
+France,2022,10.2d,10.2,d,False,False
+Croatia,2022,4.5,4.5,,False,False
+Italy,2022,9.4,9.4,,False,False
+Cyprus,2022,9.7,9.7,,False,False
+Latvia,2022,1.3,1.3,,False,False
+Lithuania,2022,0.8,0.8,,False,False
+Luxembourg,2022,6.6,6.6,,False,False
+Hungary,2022,2.6,2.6,,False,False
+Malta,2022,4.4,4.4,,False,False
+Netherlands,2022,5.8,5.8,,False,False
+Austria,2022,8.1,8.1,,False,False
+Poland,2022,7.8,7.8,,False,False
+Portugal,2022,9.2,9.2,,False,False
+Romania,2022,2.2,2.2,,False,False
+Slovenia,2022,5.7,5.7,,False,False
+Slovakia,2022,6.1,6.1,,False,False
+Finland,2022,6.0,6.0,,False,False
+Sweden,2022,7.5,7.5,,False,False
+Iceland,2022,13.5,13.5,,False,False
+Norway,2022,4.9,4.9,,False,False
+Switzerland,2022,7.2,7.2,,False,False
+United Kingdom,2022,7.51,7.51,,False,False
+Bosnia and Herzegovina,2022,7.8,7.8,,False,False
+Montenegro,2022,18.0,18.0,,False,False
+North Macedonia,2022,3.2,3.2,,False,False
+Serbia,2022,10.3,10.3,,False,False
+Türkiye,2022,29.0,29.0,,False,False
+European Union - 27 countries (from 2020),2023,7.0,7.0,,True,False
+Euro area – 21 countries (from 2026),2023,7.3,7.3,,True,False
+Belgium,2023,8.6,8.6,,False,False
+Bulgaria,2023,0.4,0.4,,False,False
+Czechia,2023,7.4,7.4,,False,False
+Denmark,2023,5.1b,5.1,b,False,False
+Germany,2023,5.3,5.3,,False,False
+Estonia,2023,1.9,1.9,,False,False
+Ireland,2023,7.8,7.8,,False,False
+Greece,2023,11.6,11.6,,False,False
+Spain,2023,6.7d,6.7,d,False,False
+France,2023,9.9d,9.9,d,False,False
+Croatia,2023,3.7,3.7,,False,False
+Italy,2023,9.6,9.6,,False,False
+Cyprus,2023,9.9,9.9,,False,False
+Latvia,2023,1.1,1.1,,False,False
+Lithuania,2023,1.1,1.1,,False,False
+Luxembourg,2023,6.0,6.0,,False,False
+Hungary,2023,2.3,2.3,,False,False
+Malta,2023,4.6,4.6,,False,False
+Netherlands,2023,5.5,5.5,,False,False
+Austria,2023,7.9,7.9,,False,False
+Poland,2023,7.5,7.5,,False,False
+Portugal,2023,9.0,9.0,,False,False
+Romania,2023,1.8,1.8,,False,False
+Slovenia,2023,5.5,5.5,,False,False
+Slovakia,2023,6.1,6.1,,False,False
+Finland,2023,5.6,5.6,,False,False
+Sweden,2023,7.3,7.3,,False,False
+Iceland,2023,13.3,13.3,,False,False
+Norway,2023,4.9,4.9,,False,False
+Switzerland,2023,7.2,7.2,,False,False
+United Kingdom,2023,6.9,6.9,,False,False
+Bosnia and Herzegovina,2023,7.2,7.2,,False,False
+Montenegro,2023,10.5,10.5,,False,False
+North Macedonia,2023,2.9,2.9,,False,False
+Serbia,2023,8.4,8.4,,False,False
+Türkiye,2023,27.4,27.4,,False,False
+European Union - 27 countries (from 2020),2024,6.5,6.5,,True,False
+Euro area – 21 countries (from 2026),2024,6.8,6.8,,True,False
+Belgium,2024,8.3,8.3,,False,False
+Bulgaria,2024,0.4b,0.4,b,False,False
+Czechia,2024,7.0,7.0,,False,False
+Denmark,2024,4.5,4.5,,False,False
+Germany,2024,5.1,5.1,,False,False
+Estonia,2024,2.4,2.4,,False,False
+Ireland,2024,7.4,7.4,,False,False
+Greece,2024,12.4,12.4,,False,False
+Spain,2024,6.3d,6.3,d,False,False
+France,2024,9.7bd,9.7,bd,False,False
+Croatia,2024,3.1,3.1,,False,False
+Italy,2024,7.6,7.6,,False,False
+Cyprus,2024,10.0,10.0,,False,False
+Latvia,2024,1.0,1.0,,False,False
+Lithuania,2024,1.3,1.3,,False,False
+Luxembourg,2024,6.3,6.3,,False,False
+Hungary,2024,2.4,2.4,,False,False
+Malta,2024,5.1,5.1,,False,False
+Netherlands,2024,5.2,5.2,,False,False
+Austria,2024,7.7,7.7,,False,False
+Poland,2024,7.0,7.0,,False,False
+Portugal,2024,9.1,9.1,,False,False
+Romania,2024,1.8,1.8,,False,False
+Slovenia,2024,5.4,5.4,,False,False
+Slovakia,2024,6.1,6.1,,False,False
+Finland,2024,5.1,5.1,,False,False
+Sweden,2024,6.8,6.8,,False,False
+Iceland,2024,11.9,11.9,,False,False
+Norway,2024,4.8,4.8,,False,False
+Switzerland,2024,7.0,7.0,,False,False
+United Kingdom,2024,6.61,6.61,,False,False
+Bosnia and Herzegovina,2024,5.9,5.9,,False,False
+Montenegro,2024,10.8,10.8,,False,False
+North Macedonia,2024,3.5,3.5,,False,False
+Serbia,2024,6.8,6.8,,False,False
+Türkiye,2024,25.9,25.9,,False,False
+European Union - 27 countries (from 2020),2025,6.2,6.2,,True,False
+Euro area – 21 countries (from 2026),2025,6.5,6.5,,True,False
+Belgium,2025,8.5,8.5,,False,False
+Bulgaria,2025,0.3,0.3,,False,False
+Czechia,2025,6.6,6.6,,False,False
+Denmark,2025,4.3,4.3,,False,False
+Germany,2025,4.9,4.9,,False,False
+Estonia,2025,2.0,2.0,,False,False
+Ireland,2025,7.5,7.5,,False,False
+Greece,2025,11.6,11.6,,False,False
+Spain,2025,6.0d,6.0,d,False,False
+France,2025,9.3d,9.3,d,False,False
+Croatia,2025,2.8,2.8,,False,False
+Italy,2025,6.9,6.9,,False,False
+Cyprus,2025,9.0,9.0,,False,False
+Latvia,2025,0.9,0.9,,False,False
+Lithuania,2025,1.0,1.0,,False,False
+Luxembourg,2025,5.9,5.9,,False,False
+Hungary,2025,2.2,2.2,,False,False
+Malta,2025,5.6,5.6,,False,False
+Netherlands,2025,5.0,5.0,,False,False
+Austria,2025,7.7,7.7,,False,False
+Poland,2025,6.7,6.7,,False,False
+Portugal,2025,8.9,8.9,,False,False
+Romania,2025,1.3,1.3,,False,False
+Slovenia,2025,4.6,4.6,,False,False
+Slovakia,2025,6.2,6.2,,False,False
+Finland,2025,5.2,5.2,,False,False
+Sweden,2025,6.5,6.5,,False,False
+Iceland,2025,11.3,11.3,,False,False
+Norway,2025,4.9,4.9,,False,False
+Switzerland,2025,6.8,6.8,,False,False
+United Kingdom,2025,6.23,6.23,,False,False
+Bosnia and Herzegovina,2025,4.0,4.0,,False,False
+Montenegro,2025,7.2,7.2,,False,False
+North Macedonia,2025,3.8,3.8,,False,False
+Serbia,2025,5.8,5.8,,False,False
+Türkiye,2025,26.6,26.6,,False,False
