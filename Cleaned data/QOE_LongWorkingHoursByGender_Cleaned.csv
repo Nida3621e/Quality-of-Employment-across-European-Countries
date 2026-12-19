@@ -1,0 +1,39 @@
+Country,Males,Females,is_aggregate,unreliable_records
+European Union - 27 countries (from 2020),8.7,3.4,TRUE,FALSE
+Euro area – 21 countries (from 2026),9.1,3.6,TRUE,FALSE
+Belgium,11.8,4.8,FALSE,FALSE
+Bulgaria,0.3,0.3,FALSE,TRUE
+Czechia,9.8,2.9,FALSE,FALSE
+Denmark,6.6,1.8,FALSE,FALSE
+Germany,7.2,2.3,FALSE,FALSE
+Estonia,2.9,1.2,FALSE,FALSE
+Ireland,11.4,3.2,FALSE,FALSE
+Greece,15.6,6.4,FALSE,FALSE
+Spain,8,3.7,FALSE,FALSE
+France,12.6,5.9,FALSE,FALSE
+Croatia,4.2,1.3,FALSE,FALSE
+Italy,9.2,3.8,FALSE,FALSE
+Cyprus,11,6.9,FALSE,FALSE
+Latvia,1.2,0.6,FALSE,TRUE
+Lithuania,1.3,0.7,FALSE,FALSE
+Luxembourg,7.5,4,FALSE,FALSE
+Hungary,3.2,1.2,FALSE,FALSE
+Malta,7.5,2.9,FALSE,FALSE
+Netherlands,8,1.7,FALSE,FALSE
+Austria,10.9,4.1,FALSE,FALSE
+Poland,9.7,3.2,FALSE,FALSE
+Portugal,11.8,5.9,FALSE,FALSE
+Romania,1.9,0.7,FALSE,FALSE
+Slovenia,6.4,2.5,FALSE,FALSE
+Slovakia,9.2,2.7,FALSE,FALSE
+Finland,7.8,2.3,FALSE,FALSE
+Sweden,8.9,3.9,FALSE,FALSE
+Iceland,17.3,4.6,FALSE,FALSE
+Norway,7.2,2.5,FALSE,FALSE
+Switzerland,9.7,3.6,FALSE,FALSE
+United Kingdom,8.56,3.5,FALSE,FALSE
+Bosnia and Herzegovina,4.8,2.8,FALSE,FALSE
+Montenegro,10.9,3.1,FALSE,FALSE
+North Macedonia,5,2.1,FALSE,FALSE
+Serbia,8,3.2,FALSE,FALSE
+Türkiye,30.1,19.6,FALSE,FALSE
