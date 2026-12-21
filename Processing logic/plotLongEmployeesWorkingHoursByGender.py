@@ -1,5 +1,6 @@
 import pandas as pd
 import matplotlib.pyplot as plt
+import numpy as np
 
 # Import CSV
 df = pd.read_csv("Cleaned data/QOE_LongWorkingHoursByGender_Cleaned.csv")
@@ -26,29 +27,6 @@ plt.grid(True, linestyle="--", alpha=0.5)
 plt.tight_layout()
 plt.show()
 
-import pandas as pd
-import matplotlib.pyplot as plt
-
-# Import CSV
-df = pd.read_csv("Cleaned data/QOE_LongWorkingHoursByGender_Cleaned.csv")
-
-# Filter aggregate and unreliable records
-df = df[
-    (~df["is_aggregate"]) &
-    (~df["unreliable_records"])
-]
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-
-# Import CSV
-df = pd.read_csv("Cleaned data/QOE_LongWorkingHoursByGender_Cleaned.csv")
-
-# Filter aggregate and unreliable records
-df = df[
-    (~df["is_aggregate"]) &
-    (~df["unreliable_records"])
-]
 
 # Set bar positions
 x = np.arange(len(df["Country"]))

@@ -23,8 +23,10 @@ has_colon_missing = df.apply(lambda col: col.astype(str).str.strip().eq(":")).an
 print("Missing values?", has_colon_missing)  # True or False
 
 # The year columns are not numbers to perform transformation for missing values, therefore converting them to numbers first
-
-year_cols = df.columns.drop(['Country', 'is_aggregate'])
+year_cols = [
+    col for col in df.columns
+    if str(col).isdigit()
+]
 
 df[year_cols] = df[year_cols].apply(pd.to_numeric, errors='coerce')
 
@@ -60,17 +62,18 @@ print((numeric_df > 100).any().any())
 # Flag unreliable records
 cols = list(df.columns)
 
+df["unreliable_records"] = False
+
 for i, col in enumerate(cols):
     if str(col).isdigit() and i + 1 < len(cols):
         next_col = cols[i + 1]
 
         if str(next_col).startswith("Unnamed"):
-            print("here")
-            if df[col].astype(str).str.contains(r"u", case=False, na=False).any():
-                df["unreliable_records"] = True
-            else:
-                df["unreliable_records"] = False
-
+            df["unreliable_records"] = (
+                df["unreliable_records"] |
+                df[next_col].astype(str).str.contains(r"u", case=False, na=False)
+            )
+            
             df.drop(columns=next_col, inplace=True)
 
 df.to_csv("Cleaned data/QOE_EmployeesWorkingatNights_cleaned.csv", index=False)

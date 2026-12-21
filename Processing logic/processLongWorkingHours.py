@@ -13,6 +13,9 @@ df = df.reset_index(drop=True)
 #Rename Time column to correctly represent countries now
 df=df.rename(columns={df.columns[0]:"Country"})
 
+#Checking data types for columns
+print(df.dtypes)
+
 # Identify year columns only
 year_cols = df.columns[df.columns.astype(str).str.isdigit()]
 
