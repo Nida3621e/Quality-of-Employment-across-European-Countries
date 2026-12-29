@@ -34,7 +34,6 @@ gender_cols = df.columns[
 df[gender_cols] = df[gender_cols].apply(pd.to_numeric, errors='coerce')
 
 #Replace missing values with means
-# Convert numeric-looking string columns if needed (skipping text/flag columns)
 df[gender_cols] = df[gender_cols].fillna(np.round(df[gender_cols].mean(),decimals=2))
 
 #Check for duplicates (uniqueness)

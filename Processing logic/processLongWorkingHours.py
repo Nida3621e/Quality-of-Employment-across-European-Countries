@@ -6,7 +6,7 @@ df = pd.read_excel("Raw data/QOE_LongHoursByYears.xlsx",
                    skipfooter=7,
                    engine="openpyxl")
 
-#Remove row with GEO(Labels)
+#Remove row with GEO(Labels) - finds rows where literal is not equal to GEO(Labels) and keeps those rows 
 df = df[df["TIME"] != "GEO (Labels)"]
 df = df.reset_index(drop=True)
 

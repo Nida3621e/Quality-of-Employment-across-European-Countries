@@ -22,18 +22,16 @@ df["is_aggregate"] = df[geo_col].str.startswith(("European Union", "Euro area"),
 has_colon_missing = df.apply(lambda col: col.astype(str).str.strip().eq(":")).any().any()
 print("Missing values?", has_colon_missing)  # True or False
 
-# The year columns are not numbers to perform transformation for missing values, therefore converting them to numbers first
+#Checking data types for columns
+print(df.dtypes)
 
+# The year columns are not numbers to perform transformation for missing values, therefore converting them to numbers first
 year_cols = df.columns.drop(['Country', 'is_aggregate'])
 
 df[year_cols] = df[year_cols].apply(pd.to_numeric, errors='coerce')
 
 #Replace missing values with means
-# Convert numeric-looking string columns if needed (skipping text/flag columns)
 df[year_cols] = df[year_cols].fillna(np.round(df[year_cols].mean(),decimals=2))
-
-#Checking data types for columns
-print(df.dtypes)
 
 #Check for duplicates (uniqueness)
 key_dupes = df.duplicated(subset=["Country"]).sum()
